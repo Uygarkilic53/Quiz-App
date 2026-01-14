@@ -48,7 +48,7 @@ A fun and interactive quiz application built with Flutter! Test your knowledge w
 ### Clone the Repository
 
 ```bash
-git clone <uygarkilic53/quiz-appl>
+git clone <uygarkilic53/quiz-app>
 cd quiz-app
 ```
 
