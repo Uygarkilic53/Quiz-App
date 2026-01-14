@@ -25,7 +25,7 @@ A fun and interactive quiz application built with Flutter! Test your knowledge w
    - Tap "Play Again" to retake the quiz
    - Tap "Back to Home" to return to the welcome screen
 
-## 📱 Screenshots
+## 📱 Screens
 
 - **Welcome Screen** - Clean start page
 - **Quiz Screen** - Question with timer circle and 4 answer options
